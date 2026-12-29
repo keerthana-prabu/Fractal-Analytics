@@ -1,0 +1,16 @@
+#Exercise 2 – Basic Calculator
+#Concepts: Arithmetic operators and user input.
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+print("\nArithmetic Operations")
+
+print("Addition:",num1+num2)
+print("Subtraction:",num1-num2)
+print("Multiplication:",num1*num2)
+
+if num2 != 0:
+    print("Division:",num1/num2)
+else:
+    print("Division is not possible")
